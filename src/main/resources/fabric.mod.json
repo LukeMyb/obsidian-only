@@ -3,16 +3,13 @@
 	"id": "obsidian_only",
 	"version": "${version}",
 	"name": "Obsidian Only",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "All blocks are replaced with obsidian.",
 	"authors": [
-		"Me!"
+		"Author"
 	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
-	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/obsidian_only/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
@@ -23,9 +20,8 @@
 		"obsidian_only.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.19.3",
-		"minecraft": "~1.16.1",
-		"java": ">=8",
-		"fabric": "*"
+		"fabricloader": ">=0.19.0",
+		"minecraft": "1.16.1",
+		"java": ">=8"
 	}
 }

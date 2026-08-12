@@ -3,7 +3,8 @@
 	"package": "com.example.obsidian_only.mixin",
 	"compatibilityLevel": "JAVA_8",
 	"mixins": [
-		"ExampleMixin"
+		"ExampleMixin",
+		"PlayerSpawnMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

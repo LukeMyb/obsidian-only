@@ -5,7 +5,8 @@
 	"mixins": [
 		"ExampleMixin",
 		"WorldSpawnMixin",
-		"PlayerSpawnMixin"
+		"PlayerSpawnMixin",
+		"DecorationInterceptMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

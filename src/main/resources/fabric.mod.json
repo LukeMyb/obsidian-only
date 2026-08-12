@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "obsidian_only",
 	"version": "${version}",
-	"name": "Example Mod",
+	"name": "Obsidian Only",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
 		"Me!"
@@ -16,11 +16,11 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.example.obsidian_only.ObsidianOnly"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json"
+		"obsidian_only.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.19.3",

@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "com.example.mixin",
+	"package": "com.example.obsidian_only.mixin",
 	"compatibilityLevel": "JAVA_8",
 	"mixins": [
 		"ExampleMixin"
